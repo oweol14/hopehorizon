@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Hope Horizon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --main-green: #43b77a;
+      --accent-orange: #fa946e;
+      --card-bg: #f8fafc;
+    }
+
+    body {
+      font-family: 'Open Sans', Arial, sans-serif;
+      background: var(--card-bg);
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar {
+      background-color: var(--main-green);
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      box-shadow: 0 2px 8px rgba(67, 183, 122, 0.07);
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: #fff !important;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: 700;
+    }
+
+    .nav-link.active,
+    .nav-link:hover {
+      color: var(--accent-orange) !important;
+    }
+
+    .page-header {
+      position: relative;
+      background: url('img/charity1.png') center/cover no-repeat;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0 0 30px 30px;
+      margin-bottom: 2rem;
+    }
+
+    .page-header-content {
+      background: rgba(67, 183, 122, 0.75);
+      border-radius: 16px;
+      box-shadow: 0 2px 16px rgba(67, 183, 122, 0.10);
+      padding: 2rem 2rem;
+      text-align: center;
+      color: #fff;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .page-header-content h1 {
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: 2.2rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .projects-card {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 2px 16px rgba(67, 183, 122, 0.05);
+      padding: 2rem;
+    }
+
+    .project-title {
+      color: var(--main-green);
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: 700;
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .project-img {
+      width: 100%;
+      max-width: 240px;
+      border-radius: 12px;
+      box-shadow: 0 2px 14px rgba(67, 183, 122, 0.12);
+      margin-bottom: 1rem;
+    }
+
+    .project-desc {
+      color: #222;
+      margin-bottom: 0.7rem;
+    }
+
+    .project-meta {
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 0.3rem;
+    }
+
+    .project-link {
+      color: var(--accent-orange);
+      font-weight: 600;
+      text-decoration: underline;
+      transition: color 0.2s;
+    }
+
+    .project-link:hover {
+      color: var(--main-green);
+    }
+
+    .projects-row {
+      margin-top: 2rem;
+    }
+
+    footer {
+      background: var(--main-green);
+      color: #fff;
+      text-align: center;
+      padding: 1.4rem 0 1rem 0;
+      margin-top: 3rem;
+      font-size: 1rem;
+      border-top-left-radius: 18px;
+      border-top-right-radius: 18px;
+      box-shadow: 0 -2px 8px rgba(67, 183, 122, 0.07);
+    }
+
+    @media (max-width: 700px) {
+      .projects-card {
+        padding: 1rem;
+        margin-top: 0;
+      }
+
+      .project-img {
+        max-width: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg mb-0">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Hope Horizon</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header mb-4">
+    <div class="page-header-content">
+      <h1>Our Projects</h1>
+      <p>Discover how we are making an impact in the community through our ongoing and completed projects.</p>
+    </div>
+  </section>
+
+  <!-- Projects Card -->
+  <div class="container">
+    <div class="projects-card">
+      <div class="row projects-row">
+        <!-- Project 1 -->
+        <div class="col-md-6 mb-5">
+          <div class="project-title">Feeding Hope</div>
+          <img src="img/p1jpg.jpg" alt="Feeding Project" class="project-img">
+          <div class="project-desc">
+            Providing nutritious meals to children in underserved communities, ensuring no child goes hungry.
+          </div>
+          <div class="project-meta">Started: 2021 | Status: Ongoing</div>
+        </div>
+        <!-- Project 2 -->
+        <div class="col-md-6 mb-5">
+          <div class="project-title">Clean Water Initiative</div>
+          <img src="img/p2.jpg" alt="Clean Water Project" class="project-img">
+          <div class="project-desc">
+            Installation of safe water systems and sanitation facilities, improving health and well-being for families.
+          </div>
+          <div class="project-meta">Started: 2022 | Status: Ongoing</div>
+        </div>
+        <!-- Project 3 -->
+        <div class="col-md-6 mb-5">
+          <div class="project-title">School Ready</div>
+          <img src="img/p3.jpg" alt="School Supplies Project" class="project-img">
+          <div class="project-desc">
+            Distributing school supplies and scholarships to empower children’s education and future success.
+          </div>
+          <div class="project-meta">Started: 2021 | Status: Completed</div>
+        </div>
+        <!-- Project 4 -->
+        <div class="col-md-6 mb-5">
+          <div class="project-title">Community Health Days</div>
+          <img src="img/p4.jpg" alt="Health Project" class="project-img">
+          <div class="project-desc">
+            Offering free health checkups, medicines, and workshops in partnership with local clinics.
+          </div>
+          <div class="project-meta">Started: 2023 | Status: Ongoing</div>
+        </div>
+      </div>
+      <!-- Add more projects as needed below -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Hope Horizon. All rights reserved.
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
